@@ -1,0 +1,41 @@
+# ModelSim / Questa simulation artifacts
+work/
+vsim.wlf
+transcript
+*.mpf
+*.mti
+
+# Xilinx ISE / WebISE build & bitstream files
+*.bit
+*.bin
+*.ngr
+*.ngc
+*.ngd
+*.ncd
+*.pcf
+*.twr
+*.twx
+*.par
+*.pad
+*.bgn
+*.drc
+*.mrp
+*.map
+*.syr
+*.xrpt
+*.xst
+*.prj
+*.lso
+*.cmd_log
+*.stx
+*.ut
+_ngo/
+_xmsgs/
+xst/
+iseconfig/
+*.gise
+*.xise
+
+# OS files
+.DS_Store
+Thumbs.db
